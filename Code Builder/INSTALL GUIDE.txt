@@ -1,3 +1,14 @@
 WARNING!
 
 THESE MAKE A NEW .APPIMAGE! FOLLOW THIS GUIDE CAREFULLY! THIS SHOWCASES HOW TO CREATE IT!
+
+1. Download the most recent version.
+
+2. Open a Terminal in That Folder:
+   Open the folder containing linuxdj.py and build_appimage.sh, right-click any empty space inside the window, and select Open in Terminal.
+   
+3. Run the .sh Script:
+   Copy and paste the following command into the terminal and press Enter (enter your Ubuntu password when prompted)
+   bash build_appimage.sh
+
+4. Once it finishes open the .APPIMAGE
